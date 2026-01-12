@@ -1,0 +1,260 @@
+<html>
+<head>
+<title>TestNG:  All Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>All Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>36/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jan 12 18:49:13 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>171 seconds (171012 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>flaky fixed </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedNetworkLatencyTest.testMultipleFieldsFixed()'><b>testMultipleFieldsFixed</b><br>Test class: com.flakiness.tests.fixed.FixedNetworkLatencyTest<br>Test method: FIXED: Validates actual content not 'Loading...'</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAsyncRenderingTest.testRerenderWithoutStalenessHandling()'><b>testRerenderWithoutStalenessHandling</b><br>Test class: com.flakiness.tests.flaky.FlakyAsyncRenderingTest<br>Test method: STABILIZED: Handles element staleness properly</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedEnvironmentTest.testCleanupVerificationFixed()'><b>testCleanupVerificationFixed</b><br>Test class: com.flakiness.tests.fixed.FixedEnvironmentTest<br>Test method: FIXED: LocalStorage cleanup verification</td>
+<td></td>
+<td>0</td>
+<td>com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedEnvironmentTest.testMultipleOperationsFixed()'><b>testMultipleOperationsFixed</b><br>Test class: com.flakiness.tests.fixed.FixedEnvironmentTest<br>Test method: FIXED: Multiple operations with state tracking</td>
+<td></td>
+<td>0</td>
+<td>com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAnimationTest.testDebouncedInputFlaky()'><b>testDebouncedInputFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyAnimationTest<br>Test method: STABILIZED: Waits for debounced input processing</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedNetworkLatencyTest.testUserDataLoadFixed()'><b>testUserDataLoadFixed</b><br>Test class: com.flakiness.tests.fixed.FixedNetworkLatencyTest<br>Test method: FIXED: Waits for data-loaded attribute</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedWaitConditionsTest.testHiddenElementFixed()'><b>testHiddenElementFixed</b><br>Test class: com.flakiness.tests.fixed.FixedWaitConditionsTest<br>Test method: FIXED: Waits for visibility, not just presence</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyWaitConditionsTest.testStaleElementFlaky()'><b>testStaleElementFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyWaitConditionsTest<br>Test method: STABILIZED: Handles stale element properly</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAnimationTest.testDebouncedInputFixed()'><b>testDebouncedInputFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAnimationTest<br>Test method: FIXED: Waits for debounced input processing</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyWaitConditionsTest.testHardcodedTimeoutFlaky()'><b>testHardcodedTimeoutFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyWaitConditionsTest<br>Test method: STABILIZED: Uses proper waits instead of hardcoded timeouts</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAnimationTest.testAnimatedButtonClickFixed()'><b>testAnimatedButtonClickFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAnimationTest<br>Test method: FIXED: Waits for animation and debounce completion</td>
+<td></td>
+<td>9</td>
+<td>com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyNetworkLatencyTest.testMultipleFieldsFlaky()'><b>testMultipleFieldsFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyNetworkLatencyTest<br>Test method: STABILIZED: Accounts for data load time properly</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAsyncRenderingTest.testRenderCountFixed()'><b>testRenderCountFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAsyncRenderingTest<br>Test method: FIXED: Waits for specific render count</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedWaitConditionsTest.testStaleElementFixed()'><b>testStaleElementFixed</b><br>Test class: com.flakiness.tests.fixed.FixedWaitConditionsTest<br>Test method: FIXED: Properly handles stale elements</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAnimationTest.testAnimatedButtonClickFlaky()'><b>testAnimatedButtonClickFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyAnimationTest<br>Test method: STABILIZED: Waits for animation and debounce completion</td>
+<td></td>
+<td>10</td>
+<td>com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAsyncRenderingTest.testRenderCountFlaky()'><b>testRenderCountFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyAsyncRenderingTest<br>Test method: STABILIZED: Waits for render to complete</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyWaitConditionsTest.testCoveredElementFlaky()'><b>testCoveredElementFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyWaitConditionsTest<br>Test method: STABILIZED: Waits for element to be clickable (not covered)</td>
+<td></td>
+<td>1</td>
+<td>com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAnimationTest.testRapidClicksFlaky()'><b>testRapidClicksFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyAnimationTest<br>Test method: STABILIZED: Handles rapid clicks with debounce consideration</td>
+<td></td>
+<td>9</td>
+<td>com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedNetworkLatencyTest.testNetworkStatusFixed()'><b>testNetworkStatusFixed</b><br>Test class: com.flakiness.tests.fixed.FixedNetworkLatencyTest<br>Test method: FIXED: Validates network status indicators</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAsyncRenderingTest.testRerenderWithStalenessHandling()'><b>testRerenderWithStalenessHandling</b><br>Test class: com.flakiness.tests.fixed.FixedAsyncRenderingTest<br>Test method: FIXED: Properly handles staleness with re-fetching</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyEnvironmentTest.testRegisterUser1Flaky()'><b>testRegisterUser1Flaky</b><br>Test class: com.flakiness.tests.flaky.FlakyEnvironmentTest<br>Test method: STABILIZED: Clears data before registration to avoid conflicts</td>
+<td></td>
+<td>1</td>
+<td>com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedEnvironmentTest.testSessionHandlingFixed()'><b>testSessionHandlingFixed</b><br>Test class: com.flakiness.tests.fixed.FixedEnvironmentTest<br>Test method: FIXED: Handles session correctly</td>
+<td></td>
+<td>0</td>
+<td>com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedEnvironmentTest.testRegisterUserWithUniqueDataFixed()'><b>testRegisterUserWithUniqueDataFixed</b><br>Test class: com.flakiness.tests.fixed.FixedEnvironmentTest<br>Test method: FIXED: Uses unique test data</td>
+<td></td>
+<td>0</td>
+<td>com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAsyncRenderingTest.testRenderIdChangeFixed()'><b>testRenderIdChangeFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAsyncRenderingTest<br>Test method: FIXED: Waits for render ID change</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAnimationTest.testMultipleInputsFixed()'><b>testMultipleInputsFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAnimationTest<br>Test method: FIXED: Multiple inputs with debounce handling</td>
+<td></td>
+<td>5</td>
+<td>com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyNetworkLatencyTest.testUserDataLoadFlaky()'><b>testUserDataLoadFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyNetworkLatencyTest<br>Test method: STABILIZED: Waits for network completion instead of just DOM</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyAsyncRenderingTest.testMultipleRerendersFlaky()'><b>testMultipleRerendersFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyAsyncRenderingTest<br>Test method: STABILIZED: Handles multiple re-renders properly</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyWaitConditionsTest.testHiddenElementFlaky()'><b>testHiddenElementFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyWaitConditionsTest<br>Test method: STABILIZED: Waits for visibility instead of just presence</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedEnvironmentTest.testCleanStateIsolationFixed()'><b>testCleanStateIsolationFixed</b><br>Test class: com.flakiness.tests.fixed.FixedEnvironmentTest<br>Test method: FIXED: Verifies clean state isolation</td>
+<td></td>
+<td>0</td>
+<td>com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedWaitConditionsTest.testCombinedWaitStrategyFixed()'><b>testCombinedWaitStrategyFixed</b><br>Test class: com.flakiness.tests.fixed.FixedWaitConditionsTest<br>Test method: FIXED: Combined wait strategy</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedWaitConditionsTest.testCoveredElementFixed()'><b>testCoveredElementFixed</b><br>Test class: com.flakiness.tests.fixed.FixedWaitConditionsTest<br>Test method: FIXED: Waits for clickability, not just visibility</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAsyncRenderingTest.testMultipleRerendersFixed()'><b>testMultipleRerendersFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAsyncRenderingTest<br>Test method: FIXED: Multiple re-renders with proper waits</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedWaitConditionsTest.testAttributeBasedWaitFixed()'><b>testAttributeBasedWaitFixed</b><br>Test class: com.flakiness.tests.fixed.FixedWaitConditionsTest<br>Test method: FIXED: Uses attribute-based wait instead of hardcoded timeout</td>
+<td></td>
+<td>1</td>
+<td>com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyEnvironmentTest.testSessionPollutionFlaky()'><b>testSessionPollutionFlaky</b><br>Test class: com.flakiness.tests.flaky.FlakyEnvironmentTest<br>Test method: STABILIZED: Resets session/cookies for isolation</td>
+<td></td>
+<td>2</td>
+<td>com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d</td></tr>
+<tr>
+<td title='com.flakiness.tests.flaky.FlakyEnvironmentTest.testRegisterUser2Flaky()'><b>testRegisterUser2Flaky</b><br>Test class: com.flakiness.tests.flaky.FlakyEnvironmentTest<br>Test method: STABILIZED: Another registration with cleanup</td>
+<td></td>
+<td>1</td>
+<td>com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d</td></tr>
+<tr>
+<td title='com.flakiness.tests.fixed.FixedAnimationTest.testSingleClickWithDebounceFixed()'><b>testSingleClickWithDebounceFixed</b><br>Test class: com.flakiness.tests.fixed.FixedAnimationTest<br>Test method: FIXED: Single click with proper wait for count change</td>
+<td></td>
+<td>3</td>
+<td>com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b</td></tr>
+</table><p>
+</body>
+</html>

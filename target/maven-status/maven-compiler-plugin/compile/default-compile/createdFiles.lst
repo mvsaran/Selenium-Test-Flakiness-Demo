@@ -1,0 +1,5 @@
+com\flakiness\pages\AsyncRenderingPage.class
+com\flakiness\pages\EnvironmentPage.class
+com\flakiness\pages\NetworkLatencyPage.class
+com\flakiness\pages\AnimationsPage.class
+com\flakiness\pages\WaitConditionsPage.class

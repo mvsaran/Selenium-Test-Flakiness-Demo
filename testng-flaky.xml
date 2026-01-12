@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Flaky Tests Only" verbose="1">
+    <test name="Intentionally Flaky Tests">
+        <groups>
+            <run>
+                <include name="flaky"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.flakiness.tests.flaky"/>
+        </packages>
+    </test>
+</suite>

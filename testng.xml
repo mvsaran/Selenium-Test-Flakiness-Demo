@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Selenium Flakiness Demo Suite" verbose="1">
+    <test name="All Tests">
+        <groups>
+            <run>
+                <include name="flaky"/>
+                <include name="fixed"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.flakiness.tests.*"/>
+        </packages>
+    </test>
+</suite>

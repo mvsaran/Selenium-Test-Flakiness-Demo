@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Selenium Flakiness Demo Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>C:\Users\mvsar\Projects\SeleniumFlakyTests\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>7 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Selenium_Flakiness_Demo_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">36 methods,   36 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" class="hide-methods passed suite-Selenium_Flakiness_Demo_Suite"> (hide)</a> <!-- hide-methods passed suite-Selenium_Flakiness_Demo_Suite -->
+                      <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" class="show-methods passed suite-Selenium_Flakiness_Demo_Suite"> (show)</a> <!-- show-methods passed suite-Selenium_Flakiness_Demo_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Selenium_Flakiness_Demo_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAnimationTest" class="method navigator-link" hash-for-method="testAnimatedButtonClickFixed">testAnimatedButtonClickFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAnimationTest" class="method navigator-link" hash-for-method="testAnimatedButtonClickFlaky">testAnimatedButtonClickFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedWaitConditionsTest" class="method navigator-link" hash-for-method="testAttributeBasedWaitFixed">testAttributeBasedWaitFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedEnvironmentTest" class="method navigator-link" hash-for-method="testCleanStateIsolationFixed">testCleanStateIsolationFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedEnvironmentTest" class="method navigator-link" hash-for-method="testCleanupVerificationFixed">testCleanupVerificationFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedWaitConditionsTest" class="method navigator-link" hash-for-method="testCombinedWaitStrategyFixed">testCombinedWaitStrategyFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedWaitConditionsTest" class="method navigator-link" hash-for-method="testCoveredElementFixed">testCoveredElementFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyWaitConditionsTest" class="method navigator-link" hash-for-method="testCoveredElementFlaky">testCoveredElementFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAnimationTest" class="method navigator-link" hash-for-method="testDebouncedInputFixed">testDebouncedInputFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAnimationTest" class="method navigator-link" hash-for-method="testDebouncedInputFlaky">testDebouncedInputFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyWaitConditionsTest" class="method navigator-link" hash-for-method="testHardcodedTimeoutFlaky">testHardcodedTimeoutFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedWaitConditionsTest" class="method navigator-link" hash-for-method="testHiddenElementFixed">testHiddenElementFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyWaitConditionsTest" class="method navigator-link" hash-for-method="testHiddenElementFlaky">testHiddenElementFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedNetworkLatencyTest" class="method navigator-link" hash-for-method="testMultipleFieldsFixed">testMultipleFieldsFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyNetworkLatencyTest" class="method navigator-link" hash-for-method="testMultipleFieldsFlaky">testMultipleFieldsFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAnimationTest" class="method navigator-link" hash-for-method="testMultipleInputsFixed">testMultipleInputsFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedEnvironmentTest" class="method navigator-link" hash-for-method="testMultipleOperationsFixed">testMultipleOperationsFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAsyncRenderingTest" class="method navigator-link" hash-for-method="testMultipleRerendersFixed">testMultipleRerendersFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAsyncRenderingTest" class="method navigator-link" hash-for-method="testMultipleRerendersFlaky">testMultipleRerendersFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedNetworkLatencyTest" class="method navigator-link" hash-for-method="testNetworkStatusFixed">testNetworkStatusFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAnimationTest" class="method navigator-link" hash-for-method="testRapidClicksFlaky">testRapidClicksFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyEnvironmentTest" class="method navigator-link" hash-for-method="testRegisterUser1Flaky">testRegisterUser1Flaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyEnvironmentTest" class="method navigator-link" hash-for-method="testRegisterUser2Flaky">testRegisterUser2Flaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedEnvironmentTest" class="method navigator-link" hash-for-method="testRegisterUserWithUniqueDataFixed">testRegisterUserWithUniqueDataFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAsyncRenderingTest" class="method navigator-link" hash-for-method="testRenderCountFixed">testRenderCountFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAsyncRenderingTest" class="method navigator-link" hash-for-method="testRenderCountFlaky">testRenderCountFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAsyncRenderingTest" class="method navigator-link" hash-for-method="testRenderIdChangeFixed">testRenderIdChangeFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAsyncRenderingTest" class="method navigator-link" hash-for-method="testRerenderWithStalenessHandling">testRerenderWithStalenessHandling</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyAsyncRenderingTest" class="method navigator-link" hash-for-method="testRerenderWithoutStalenessHandling">testRerenderWithoutStalenessHandling</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedEnvironmentTest" class="method navigator-link" hash-for-method="testSessionHandlingFixed">testSessionHandlingFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyEnvironmentTest" class="method navigator-link" hash-for-method="testSessionPollutionFlaky">testSessionPollutionFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedAnimationTest" class="method navigator-link" hash-for-method="testSingleClickWithDebounceFixed">testSingleClickWithDebounceFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedWaitConditionsTest" class="method navigator-link" hash-for-method="testStaleElementFixed">testStaleElementFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyWaitConditionsTest" class="method navigator-link" hash-for-method="testStaleElementFlaky">testStaleElementFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.fixed.FixedNetworkLatencyTest" class="method navigator-link" hash-for-method="testUserDataLoadFixed">testUserDataLoadFixed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Selenium_Flakiness_Demo_Suite" title="com.flakiness.tests.flaky.FlakyNetworkLatencyTest" class="method navigator-link" hash-for-method="testUserDataLoadFlaky">testUserDataLoadFlaky</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Selenium_Flakiness_Demo_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Selenium_Flakiness_Demo_Suite" class="panel Selenium_Flakiness_Demo_Suite">
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.flaky.FlakyAnimationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAnimatedButtonClickFlaky">
+                  </a> <!-- testAnimatedButtonClickFlaky -->
+                  <span class="method-name">testAnimatedButtonClickFlaky</span>
+                  <em>
+(STABILIZED: Waits for animation and debounce completion)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDebouncedInputFlaky">
+                  </a> <!-- testDebouncedInputFlaky -->
+                  <span class="method-name">testDebouncedInputFlaky</span>
+                  <em>
+(STABILIZED: Waits for debounced input processing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRapidClicksFlaky">
+                  </a> <!-- testRapidClicksFlaky -->
+                  <span class="method-name">testRapidClicksFlaky</span>
+                  <em>
+(STABILIZED: Handles rapid clicks with debounce consideration)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.flaky.FlakyWaitConditionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCoveredElementFlaky">
+                  </a> <!-- testCoveredElementFlaky -->
+                  <span class="method-name">testCoveredElementFlaky</span>
+                  <em>
+(STABILIZED: Waits for element to be clickable (not covered))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHardcodedTimeoutFlaky">
+                  </a> <!-- testHardcodedTimeoutFlaky -->
+                  <span class="method-name">testHardcodedTimeoutFlaky</span>
+                  <em>
+(STABILIZED: Uses proper waits instead of hardcoded timeouts)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHiddenElementFlaky">
+                  </a> <!-- testHiddenElementFlaky -->
+                  <span class="method-name">testHiddenElementFlaky</span>
+                  <em>
+(STABILIZED: Waits for visibility instead of just presence)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testStaleElementFlaky">
+                  </a> <!-- testStaleElementFlaky -->
+                  <span class="method-name">testStaleElementFlaky</span>
+                  <em>
+(STABILIZED: Handles stale element properly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.fixed.FixedAsyncRenderingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleRerendersFixed">
+                  </a> <!-- testMultipleRerendersFixed -->
+                  <span class="method-name">testMultipleRerendersFixed</span>
+                  <em>
+(FIXED: Multiple re-renders with proper waits)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRenderCountFixed">
+                  </a> <!-- testRenderCountFixed -->
+                  <span class="method-name">testRenderCountFixed</span>
+                  <em>
+(FIXED: Waits for specific render count)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRenderIdChangeFixed">
+                  </a> <!-- testRenderIdChangeFixed -->
+                  <span class="method-name">testRenderIdChangeFixed</span>
+                  <em>
+(FIXED: Waits for render ID change)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRerenderWithStalenessHandling">
+                  </a> <!-- testRerenderWithStalenessHandling -->
+                  <span class="method-name">testRerenderWithStalenessHandling</span>
+                  <em>
+(FIXED: Properly handles staleness with re-fetching)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.flaky.FlakyEnvironmentTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterUser1Flaky">
+                  </a> <!-- testRegisterUser1Flaky -->
+                  <span class="method-name">testRegisterUser1Flaky</span>
+                  <em>
+(STABILIZED: Clears data before registration to avoid conflicts)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterUser2Flaky">
+                  </a> <!-- testRegisterUser2Flaky -->
+                  <span class="method-name">testRegisterUser2Flaky</span>
+                  <em>
+(STABILIZED: Another registration with cleanup)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSessionPollutionFlaky">
+                  </a> <!-- testSessionPollutionFlaky -->
+                  <span class="method-name">testSessionPollutionFlaky</span>
+                  <em>
+(STABILIZED: Resets session/cookies for isolation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.fixed.FixedNetworkLatencyTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleFieldsFixed">
+                  </a> <!-- testMultipleFieldsFixed -->
+                  <span class="method-name">testMultipleFieldsFixed</span>
+                  <em>
+(FIXED: Validates actual content not 'Loading...')                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNetworkStatusFixed">
+                  </a> <!-- testNetworkStatusFixed -->
+                  <span class="method-name">testNetworkStatusFixed</span>
+                  <em>
+(FIXED: Validates network status indicators)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testUserDataLoadFixed">
+                  </a> <!-- testUserDataLoadFixed -->
+                  <span class="method-name">testUserDataLoadFixed</span>
+                  <em>
+(FIXED: Waits for data-loaded attribute)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.flaky.FlakyAsyncRenderingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleRerendersFlaky">
+                  </a> <!-- testMultipleRerendersFlaky -->
+                  <span class="method-name">testMultipleRerendersFlaky</span>
+                  <em>
+(STABILIZED: Handles multiple re-renders properly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRenderCountFlaky">
+                  </a> <!-- testRenderCountFlaky -->
+                  <span class="method-name">testRenderCountFlaky</span>
+                  <em>
+(STABILIZED: Waits for render to complete)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRerenderWithoutStalenessHandling">
+                  </a> <!-- testRerenderWithoutStalenessHandling -->
+                  <span class="method-name">testRerenderWithoutStalenessHandling</span>
+                  <em>
+(STABILIZED: Handles element staleness properly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.fixed.FixedEnvironmentTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCleanStateIsolationFixed">
+                  </a> <!-- testCleanStateIsolationFixed -->
+                  <span class="method-name">testCleanStateIsolationFixed</span>
+                  <em>
+(FIXED: Verifies clean state isolation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCleanupVerificationFixed">
+                  </a> <!-- testCleanupVerificationFixed -->
+                  <span class="method-name">testCleanupVerificationFixed</span>
+                  <em>
+(FIXED: LocalStorage cleanup verification)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleOperationsFixed">
+                  </a> <!-- testMultipleOperationsFixed -->
+                  <span class="method-name">testMultipleOperationsFixed</span>
+                  <em>
+(FIXED: Multiple operations with state tracking)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRegisterUserWithUniqueDataFixed">
+                  </a> <!-- testRegisterUserWithUniqueDataFixed -->
+                  <span class="method-name">testRegisterUserWithUniqueDataFixed</span>
+                  <em>
+(FIXED: Uses unique test data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSessionHandlingFixed">
+                  </a> <!-- testSessionHandlingFixed -->
+                  <span class="method-name">testSessionHandlingFixed</span>
+                  <em>
+(FIXED: Handles session correctly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.flaky.FlakyNetworkLatencyTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleFieldsFlaky">
+                  </a> <!-- testMultipleFieldsFlaky -->
+                  <span class="method-name">testMultipleFieldsFlaky</span>
+                  <em>
+(STABILIZED: Accounts for data load time properly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testUserDataLoadFlaky">
+                  </a> <!-- testUserDataLoadFlaky -->
+                  <span class="method-name">testUserDataLoadFlaky</span>
+                  <em>
+(STABILIZED: Waits for network completion instead of just DOM)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.fixed.FixedAnimationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAnimatedButtonClickFixed">
+                  </a> <!-- testAnimatedButtonClickFixed -->
+                  <span class="method-name">testAnimatedButtonClickFixed</span>
+                  <em>
+(FIXED: Waits for animation and debounce completion)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDebouncedInputFixed">
+                  </a> <!-- testDebouncedInputFixed -->
+                  <span class="method-name">testDebouncedInputFixed</span>
+                  <em>
+(FIXED: Waits for debounced input processing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleInputsFixed">
+                  </a> <!-- testMultipleInputsFixed -->
+                  <span class="method-name">testMultipleInputsFixed</span>
+                  <em>
+(FIXED: Multiple inputs with debounce handling)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSingleClickWithDebounceFixed">
+                  </a> <!-- testSingleClickWithDebounceFixed -->
+                  <span class="method-name">testSingleClickWithDebounceFixed</span>
+                  <em>
+(FIXED: Single click with proper wait for count change)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+          <div class="suite-Selenium_Flakiness_Demo_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.flakiness.tests.fixed.FixedWaitConditionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAttributeBasedWaitFixed">
+                  </a> <!-- testAttributeBasedWaitFixed -->
+                  <span class="method-name">testAttributeBasedWaitFixed</span>
+                  <em>
+(FIXED: Uses attribute-based wait instead of hardcoded timeout)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCombinedWaitStrategyFixed">
+                  </a> <!-- testCombinedWaitStrategyFixed -->
+                  <span class="method-name">testCombinedWaitStrategyFixed</span>
+                  <em>
+(FIXED: Combined wait strategy)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCoveredElementFixed">
+                  </a> <!-- testCoveredElementFixed -->
+                  <span class="method-name">testCoveredElementFixed</span>
+                  <em>
+(FIXED: Waits for clickability, not just visibility)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHiddenElementFixed">
+                  </a> <!-- testHiddenElementFixed -->
+                  <span class="method-name">testHiddenElementFixed</span>
+                  <em>
+(FIXED: Waits for visibility, not just presence)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testStaleElementFixed">
+                  </a> <!-- testStaleElementFixed -->
+                  <span class="method-name">testStaleElementFixed</span>
+                  <em>
+(FIXED: Properly handles stale elements)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Selenium_Flakiness_Demo_Suite-class-passed -->
+        </div> <!-- panel Selenium_Flakiness_Demo_Suite -->
+        <div panel-name="test-xml-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\mvsar\Projects\SeleniumFlakyTests\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Selenium Flakiness Demo Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;All Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;flaky&quot;/&gt;
+        &lt;include name=&quot;fixed&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.flakiness.tests.*&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.flakiness.tests.diagnostics.InfrastructureDiagnosticsTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.fixed.FixedAnimationTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.fixed.FixedAsyncRenderingTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.fixed.FixedEnvironmentTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.fixed.FixedNetworkLatencyTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.fixed.FixedWaitConditionsTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.flaky.FlakyAnimationTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.flaky.FlakyAsyncRenderingTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.flaky.FlakyEnvironmentTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.flaky.FlakyNetworkLatencyTest&quot;/&gt;
+      &lt;class name=&quot;com.flakiness.tests.flaky.FlakyWaitConditionsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- All Tests --&gt;
+&lt;/suite&gt; &lt;!-- Selenium Flakiness Demo Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Selenium Flakiness Demo Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">All Tests (11 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Selenium Flakiness Demo Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">animation</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAnimatedButtonClickFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAnimatedButtonClickFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testDebouncedInputFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testDebouncedInputFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleInputsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRapidClicksFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSingleClickWithDebounceFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">async</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleRerendersFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleRerendersFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderCountFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderCountFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderIdChangeFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRerenderWithStalenessHandling</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRerenderWithoutStalenessHandling</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">environment</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCleanStateIsolationFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCleanupVerificationFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleOperationsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUser1Flaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUser2Flaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUserWithUniqueDataFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSessionHandlingFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSessionPollutionFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">fixed</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAnimatedButtonClickFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAttributeBasedWaitFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCleanStateIsolationFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCleanupVerificationFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCombinedWaitStrategyFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCoveredElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testDebouncedInputFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHiddenElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleFieldsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleInputsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleOperationsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleRerendersFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testNetworkStatusFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUserWithUniqueDataFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderCountFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderIdChangeFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRerenderWithStalenessHandling</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSessionHandlingFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSingleClickWithDebounceFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testStaleElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testUserDataLoadFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">flaky</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAnimatedButtonClickFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCoveredElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testDebouncedInputFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHardcodedTimeoutFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHiddenElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleFieldsFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleRerendersFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRapidClicksFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUser1Flaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRegisterUser2Flaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRenderCountFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testRerenderWithoutStalenessHandling</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSessionPollutionFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testStaleElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testUserDataLoadFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">network</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleFieldsFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleFieldsFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testNetworkStatusFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testUserDataLoadFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testUserDataLoadFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">waits</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testAttributeBasedWaitFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCombinedWaitStrategyFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCoveredElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCoveredElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHardcodedTimeoutFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHiddenElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHiddenElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testStaleElementFixed</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testStaleElementFlaky</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Selenium Flakiness Demo Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Selenium_Flakiness_Demo_Suite');
+function tableData_Selenium_Flakiness_Demo_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(36);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testAnimatedButtonClickFlaky')
+data.setCell(0, 2, 'com.flakiness.tests.flaky.FlakyAnimationTest')
+data.setCell(0, 3, 10515);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testRapidClicksFlaky')
+data.setCell(1, 2, 'com.flakiness.tests.flaky.FlakyAnimationTest')
+data.setCell(1, 3, 9653);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testAnimatedButtonClickFixed')
+data.setCell(2, 2, 'com.flakiness.tests.fixed.FixedAnimationTest')
+data.setCell(2, 3, 9452);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testMultipleInputsFixed')
+data.setCell(3, 2, 'com.flakiness.tests.fixed.FixedAnimationTest')
+data.setCell(3, 3, 5087);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testDebouncedInputFixed')
+data.setCell(4, 2, 'com.flakiness.tests.fixed.FixedAnimationTest')
+data.setCell(4, 3, 3865);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testMultipleRerendersFixed')
+data.setCell(5, 2, 'com.flakiness.tests.fixed.FixedAsyncRenderingTest')
+data.setCell(5, 3, 3659);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testSingleClickWithDebounceFixed')
+data.setCell(6, 2, 'com.flakiness.tests.fixed.FixedAnimationTest')
+data.setCell(6, 3, 3656);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testCoveredElementFixed')
+data.setCell(7, 2, 'com.flakiness.tests.fixed.FixedWaitConditionsTest')
+data.setCell(7, 3, 3584);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testMultipleRerendersFlaky')
+data.setCell(8, 2, 'com.flakiness.tests.flaky.FlakyAsyncRenderingTest')
+data.setCell(8, 3, 3538);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testMultipleFieldsFlaky')
+data.setCell(9, 2, 'com.flakiness.tests.flaky.FlakyNetworkLatencyTest')
+data.setCell(9, 3, 3526);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testDebouncedInputFlaky')
+data.setCell(10, 2, 'com.flakiness.tests.flaky.FlakyAnimationTest')
+data.setCell(10, 3, 3187);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testCombinedWaitStrategyFixed')
+data.setCell(11, 2, 'com.flakiness.tests.fixed.FixedWaitConditionsTest')
+data.setCell(11, 3, 3145);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testNetworkStatusFixed')
+data.setCell(12, 2, 'com.flakiness.tests.fixed.FixedNetworkLatencyTest')
+data.setCell(12, 3, 3075);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testMultipleFieldsFixed')
+data.setCell(13, 2, 'com.flakiness.tests.fixed.FixedNetworkLatencyTest')
+data.setCell(13, 3, 3043);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testUserDataLoadFixed')
+data.setCell(14, 2, 'com.flakiness.tests.fixed.FixedNetworkLatencyTest')
+data.setCell(14, 3, 2981);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testHiddenElementFlaky')
+data.setCell(15, 2, 'com.flakiness.tests.flaky.FlakyWaitConditionsTest')
+data.setCell(15, 3, 2975);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testHiddenElementFixed')
+data.setCell(16, 2, 'com.flakiness.tests.fixed.FixedWaitConditionsTest')
+data.setCell(16, 3, 2931);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testUserDataLoadFlaky')
+data.setCell(17, 2, 'com.flakiness.tests.flaky.FlakyNetworkLatencyTest')
+data.setCell(17, 3, 2889);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testHardcodedTimeoutFlaky')
+data.setCell(18, 2, 'com.flakiness.tests.flaky.FlakyWaitConditionsTest')
+data.setCell(18, 3, 2852);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'testRenderCountFixed')
+data.setCell(19, 2, 'com.flakiness.tests.fixed.FixedAsyncRenderingTest')
+data.setCell(19, 3, 2444);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'testRenderCountFlaky')
+data.setCell(20, 2, 'com.flakiness.tests.flaky.FlakyAsyncRenderingTest')
+data.setCell(20, 3, 2435);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'testRerenderWithoutStalenessHandling')
+data.setCell(21, 2, 'com.flakiness.tests.flaky.FlakyAsyncRenderingTest')
+data.setCell(21, 3, 2400);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'testRenderIdChangeFixed')
+data.setCell(22, 2, 'com.flakiness.tests.fixed.FixedAsyncRenderingTest')
+data.setCell(22, 3, 2398);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'testRerenderWithStalenessHandling')
+data.setCell(23, 2, 'com.flakiness.tests.fixed.FixedAsyncRenderingTest')
+data.setCell(23, 3, 2393);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'testStaleElementFixed')
+data.setCell(24, 2, 'com.flakiness.tests.fixed.FixedWaitConditionsTest')
+data.setCell(24, 3, 2329);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'testStaleElementFlaky')
+data.setCell(25, 2, 'com.flakiness.tests.flaky.FlakyWaitConditionsTest')
+data.setCell(25, 3, 2269);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'testSessionPollutionFlaky')
+data.setCell(26, 2, 'com.flakiness.tests.flaky.FlakyEnvironmentTest')
+data.setCell(26, 3, 2127);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'testAttributeBasedWaitFixed')
+data.setCell(27, 2, 'com.flakiness.tests.fixed.FixedWaitConditionsTest')
+data.setCell(27, 3, 1967);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'testCoveredElementFlaky')
+data.setCell(28, 2, 'com.flakiness.tests.flaky.FlakyWaitConditionsTest')
+data.setCell(28, 3, 1392);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'testRegisterUser1Flaky')
+data.setCell(29, 2, 'com.flakiness.tests.flaky.FlakyEnvironmentTest')
+data.setCell(29, 3, 1364);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'testRegisterUser2Flaky')
+data.setCell(30, 2, 'com.flakiness.tests.flaky.FlakyEnvironmentTest')
+data.setCell(30, 3, 1353);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'testSessionHandlingFixed')
+data.setCell(31, 2, 'com.flakiness.tests.fixed.FixedEnvironmentTest')
+data.setCell(31, 3, 415);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'testMultipleOperationsFixed')
+data.setCell(32, 2, 'com.flakiness.tests.fixed.FixedEnvironmentTest')
+data.setCell(32, 3, 352);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'testRegisterUserWithUniqueDataFixed')
+data.setCell(33, 2, 'com.flakiness.tests.fixed.FixedEnvironmentTest')
+data.setCell(33, 3, 172);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'testCleanStateIsolationFixed')
+data.setCell(34, 2, 'com.flakiness.tests.fixed.FixedEnvironmentTest')
+data.setCell(34, 3, 132);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'testCleanupVerificationFixed')
+data.setCell(35, 2, 'com.flakiness.tests.fixed.FixedEnvironmentTest')
+data.setCell(35, 3, 63);
+window.suiteTableData['Selenium_Flakiness_Demo_Suite']= { tableData: data, tableDiv: 'times-div-Selenium_Flakiness_Demo_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Selenium_Flakiness_Demo_Suite">
+              </div> <!-- times-div-Selenium_Flakiness_Demo_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Selenium Flakiness Demo Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">1 ignored method</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.flakiness.tests.diagnostics.InfrastructureDiagnosticsTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">testInfrastructureHealth</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Selenium_Flakiness_Demo_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.fixed.FixedAnimationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAnimatedButtonClickFixed</span>
+                <span class="method-start">2708 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAnimatedButtonClickFixed status=SUCCESS method=FixedAnimationTest.testAnimatedB...)</span>
+                <span class="method-start">12164 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">12450 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDebouncedInputFixed</span>
+                <span class="method-start">13599 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDebouncedInputFixed status=SUCCESS method=FixedAnimationTest.testDebouncedInput...)</span>
+                <span class="method-start">17465 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">17779 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleInputsFixed</span>
+                <span class="method-start">18863 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleInputsFixed status=SUCCESS method=FixedAnimationTest.testMultipleInputs...)</span>
+                <span class="method-start">23950 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">24246 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSingleClickWithDebounceFixed</span>
+                <span class="method-start">25400 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSingleClickWithDebounceFixed status=SUCCESS method=FixedAnimationTest.testSingl...)</span>
+                <span class="method-start">29057 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.fixed.FixedAsyncRenderingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">29351 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleRerendersFixed</span>
+                <span class="method-start">30395 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleRerendersFixed status=SUCCESS method=FixedAsyncRenderingTest.testMultip...)</span>
+                <span class="method-start">34055 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">34320 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRenderCountFixed</span>
+                <span class="method-start">35317 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRenderCountFixed status=SUCCESS method=FixedAsyncRenderingTest.testRenderCountF...)</span>
+                <span class="method-start">37763 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">38087 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRenderIdChangeFixed</span>
+                <span class="method-start">39050 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRenderIdChangeFixed status=SUCCESS method=FixedAsyncRenderingTest.testRenderIdC...)</span>
+                <span class="method-start">41449 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">41793 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRerenderWithStalenessHandling</span>
+                <span class="method-start">42759 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRerenderWithStalenessHandling status=SUCCESS method=FixedAsyncRenderingTest.tes...)</span>
+                <span class="method-start">45153 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.fixed.FixedEnvironmentTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">45465 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpEnvironment</span>
+                <span class="method-start">46506 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCleanStateIsolationFixed</span>
+                <span class="method-start">48813 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanUpEnvironment</span>
+                <span class="method-start">48946 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCleanStateIsolationFixed status=SUCCESS method=FixedEnvironmentTest.testCleanSt...)</span>
+                <span class="method-start">48969 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">49308 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpEnvironment</span>
+                <span class="method-start">50383 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCleanupVerificationFixed</span>
+                <span class="method-start">52604 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanUpEnvironment</span>
+                <span class="method-start">52667 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCleanupVerificationFixed status=SUCCESS method=FixedEnvironmentTest.testCleanup...)</span>
+                <span class="method-start">52690 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">53096 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpEnvironment</span>
+                <span class="method-start">54155 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleOperationsFixed</span>
+                <span class="method-start">56455 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanUpEnvironment</span>
+                <span class="method-start">56809 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleOperationsFixed status=SUCCESS method=FixedEnvironmentTest.testMultiple...)</span>
+                <span class="method-start">56831 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">57243 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpEnvironment</span>
+                <span class="method-start">58303 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterUserWithUniqueDataFixed</span>
+                <span class="method-start">60755 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanUpEnvironment</span>
+                <span class="method-start">60927 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRegisterUserWithUniqueDataFixed status=SUCCESS method=FixedEnvironmentTest.test...)</span>
+                <span class="method-start">60951 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">61325 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpEnvironment</span>
+                <span class="method-start">62329 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSessionHandlingFixed</span>
+                <span class="method-start">64679 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanUpEnvironment</span>
+                <span class="method-start">65095 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSessionHandlingFixed status=SUCCESS method=FixedEnvironmentTest.testSessionHand...)</span>
+                <span class="method-start">65116 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.fixed.FixedNetworkLatencyTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">65513 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleFieldsFixed</span>
+                <span class="method-start">66564 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleFieldsFixed status=SUCCESS method=FixedNetworkLatencyTest.testMultipleF...)</span>
+                <span class="method-start">69608 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">69866 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testNetworkStatusFixed</span>
+                <span class="method-start">70919 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testNetworkStatusFixed status=SUCCESS method=FixedNetworkLatencyTest.testNetworkSta...)</span>
+                <span class="method-start">73994 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">74297 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testUserDataLoadFixed</span>
+                <span class="method-start">75273 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testUserDataLoadFixed status=SUCCESS method=FixedNetworkLatencyTest.testUserDataLoa...)</span>
+                <span class="method-start">78254 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.fixed.FixedWaitConditionsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">78521 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAttributeBasedWaitFixed</span>
+                <span class="method-start">79471 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAttributeBasedWaitFixed status=SUCCESS method=FixedWaitConditionsTest.testAttri...)</span>
+                <span class="method-start">81438 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">81686 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCombinedWaitStrategyFixed</span>
+                <span class="method-start">82737 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCombinedWaitStrategyFixed status=SUCCESS method=FixedWaitConditionsTest.testCom...)</span>
+                <span class="method-start">85882 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">86998 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCoveredElementFixed</span>
+                <span class="method-start">87938 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCoveredElementFixed status=SUCCESS method=FixedWaitConditionsTest.testCoveredEl...)</span>
+                <span class="method-start">91522 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">91792 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testHiddenElementFixed</span>
+                <span class="method-start">92769 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testHiddenElementFixed status=SUCCESS method=FixedWaitConditionsTest.testHiddenElem...)</span>
+                <span class="method-start">95701 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">95951 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testStaleElementFixed</span>
+                <span class="method-start">97045 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testStaleElementFixed status=SUCCESS method=FixedWaitConditionsTest.testStaleElemen...)</span>
+                <span class="method-start">99374 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.flaky.FlakyAnimationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">99680 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAnimatedButtonClickFlaky</span>
+                <span class="method-start">100629 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAnimatedButtonClickFlaky status=SUCCESS method=FlakyAnimationTest.testAnimatedB...)</span>
+                <span class="method-start">111144 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">111446 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDebouncedInputFlaky</span>
+                <span class="method-start">112404 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDebouncedInputFlaky status=SUCCESS method=FlakyAnimationTest.testDebouncedInput...)</span>
+                <span class="method-start">115591 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">115837 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRapidClicksFlaky</span>
+                <span class="method-start">116816 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRapidClicksFlaky status=SUCCESS method=FlakyAnimationTest.testRapidClicksFlaky(...)</span>
+                <span class="method-start">126469 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.flaky.FlakyAsyncRenderingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">126754 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleRerendersFlaky</span>
+                <span class="method-start">127754 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleRerendersFlaky status=SUCCESS method=FlakyAsyncRenderingTest.testMultip...)</span>
+                <span class="method-start">131292 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">131569 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRenderCountFlaky</span>
+                <span class="method-start">132547 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRenderCountFlaky status=SUCCESS method=FlakyAsyncRenderingTest.testRenderCountF...)</span>
+                <span class="method-start">134982 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">135271 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRerenderWithoutStalenessHandling</span>
+                <span class="method-start">136277 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRerenderWithoutStalenessHandling status=SUCCESS method=FlakyAsyncRenderingTest....)</span>
+                <span class="method-start">138677 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.flaky.FlakyEnvironmentTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">138996 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterUser1Flaky</span>
+                <span class="method-start">139966 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRegisterUser1Flaky status=SUCCESS method=FlakyEnvironmentTest.testRegisterUser1...)</span>
+                <span class="method-start">141330 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">141572 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRegisterUser2Flaky</span>
+                <span class="method-start">142506 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRegisterUser2Flaky status=SUCCESS method=FlakyEnvironmentTest.testRegisterUser2...)</span>
+                <span class="method-start">143860 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">144122 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSessionPollutionFlaky</span>
+                <span class="method-start">145080 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSessionPollutionFlaky status=SUCCESS method=FlakyEnvironmentTest.testSessionPol...)</span>
+                <span class="method-start">147207 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.flaky.FlakyNetworkLatencyTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">147507 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleFieldsFlaky</span>
+                <span class="method-start">148467 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleFieldsFlaky status=SUCCESS method=FlakyNetworkLatencyTest.testMultipleF...)</span>
+                <span class="method-start">151994 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">152280 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testUserDataLoadFlaky</span>
+                <span class="method-start">153236 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testUserDataLoadFlaky status=SUCCESS method=FlakyNetworkLatencyTest.testUserDataLoa...)</span>
+                <span class="method-start">156126 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.flakiness.tests.flaky.FlakyWaitConditionsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">156434 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCoveredElementFlaky</span>
+                <span class="method-start">157447 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCoveredElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testCoveredEl...)</span>
+                <span class="method-start">158839 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">159111 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testHardcodedTimeoutFlaky</span>
+                <span class="method-start">160073 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testHardcodedTimeoutFlaky status=SUCCESS method=FlakyWaitConditionsTest.testHardcod...)</span>
+                <span class="method-start">162926 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">163199 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testHiddenElementFlaky</span>
+                <span class="method-start">164138 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testHiddenElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testHiddenElem...)</span>
+                <span class="method-start">167114 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">167394 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testStaleElementFlaky</span>
+                <span class="method-start">168357 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testStaleElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testStaleElemen...)</span>
+                <span class="method-start">170626 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

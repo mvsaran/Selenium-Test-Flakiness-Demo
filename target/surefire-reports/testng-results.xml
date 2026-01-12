@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="36" passed="36" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-12T18:49:13 IST" name="Selenium Flakiness Demo Suite" finished-at="2026-01-12T18:52:04 IST" duration-ms="171012">
+    <groups>
+      <group name="async">
+        <method signature="FixedAsyncRenderingTest.testMultipleRerendersFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testMultipleRerendersFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRenderCountFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRenderCountFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRenderIdChangeFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRenderIdChangeFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRerenderWithStalenessHandling()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRerenderWithStalenessHandling" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FlakyAsyncRenderingTest.testMultipleRerendersFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testMultipleRerendersFlaky" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+        <method signature="FlakyAsyncRenderingTest.testRenderCountFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testRenderCountFlaky" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+        <method signature="FlakyAsyncRenderingTest.testRerenderWithoutStalenessHandling()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testRerenderWithoutStalenessHandling" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+      </group> <!-- async -->
+      <group name="environment">
+        <method signature="FixedEnvironmentTest.testCleanStateIsolationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testCleanStateIsolationFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testCleanupVerificationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testCleanupVerificationFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testMultipleOperationsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testMultipleOperationsFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testRegisterUserWithUniqueDataFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testRegisterUserWithUniqueDataFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testSessionHandlingFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testSessionHandlingFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FlakyEnvironmentTest.testRegisterUser1Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testRegisterUser1Flaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+        <method signature="FlakyEnvironmentTest.testRegisterUser2Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testRegisterUser2Flaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+        <method signature="FlakyEnvironmentTest.testSessionPollutionFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testSessionPollutionFlaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+      </group> <!-- environment -->
+      <group name="waits">
+        <method signature="FixedWaitConditionsTest.testAttributeBasedWaitFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testAttributeBasedWaitFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testCombinedWaitStrategyFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testCombinedWaitStrategyFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testCoveredElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testCoveredElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testHiddenElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testHiddenElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testStaleElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testStaleElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testCoveredElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testCoveredElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testHardcodedTimeoutFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testHardcodedTimeoutFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testHiddenElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testHiddenElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testStaleElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testStaleElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+      </group> <!-- waits -->
+      <group name="flaky">
+        <method signature="FlakyAnimationTest.testAnimatedButtonClickFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testAnimatedButtonClickFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+        <method signature="FlakyAnimationTest.testDebouncedInputFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testDebouncedInputFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+        <method signature="FlakyAnimationTest.testRapidClicksFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testRapidClicksFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+        <method signature="FlakyAsyncRenderingTest.testMultipleRerendersFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testMultipleRerendersFlaky" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+        <method signature="FlakyAsyncRenderingTest.testRenderCountFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testRenderCountFlaky" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+        <method signature="FlakyAsyncRenderingTest.testRerenderWithoutStalenessHandling()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" name="testRerenderWithoutStalenessHandling" class="com.flakiness.tests.flaky.FlakyAsyncRenderingTest"/>
+        <method signature="FlakyEnvironmentTest.testRegisterUser1Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testRegisterUser1Flaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+        <method signature="FlakyEnvironmentTest.testRegisterUser2Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testRegisterUser2Flaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+        <method signature="FlakyEnvironmentTest.testSessionPollutionFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" name="testSessionPollutionFlaky" class="com.flakiness.tests.flaky.FlakyEnvironmentTest"/>
+        <method signature="FlakyNetworkLatencyTest.testMultipleFieldsFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" name="testMultipleFieldsFlaky" class="com.flakiness.tests.flaky.FlakyNetworkLatencyTest"/>
+        <method signature="FlakyNetworkLatencyTest.testUserDataLoadFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" name="testUserDataLoadFlaky" class="com.flakiness.tests.flaky.FlakyNetworkLatencyTest"/>
+        <method signature="FlakyWaitConditionsTest.testCoveredElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testCoveredElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testHardcodedTimeoutFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testHardcodedTimeoutFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testHiddenElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testHiddenElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+        <method signature="FlakyWaitConditionsTest.testStaleElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" name="testStaleElementFlaky" class="com.flakiness.tests.flaky.FlakyWaitConditionsTest"/>
+      </group> <!-- flaky -->
+      <group name="fixed">
+        <method signature="FixedAnimationTest.testAnimatedButtonClickFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testAnimatedButtonClickFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testDebouncedInputFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testDebouncedInputFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testMultipleInputsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testMultipleInputsFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testSingleClickWithDebounceFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testSingleClickWithDebounceFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAsyncRenderingTest.testMultipleRerendersFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testMultipleRerendersFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRenderCountFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRenderCountFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRenderIdChangeFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRenderIdChangeFixed" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedAsyncRenderingTest.testRerenderWithStalenessHandling()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" name="testRerenderWithStalenessHandling" class="com.flakiness.tests.fixed.FixedAsyncRenderingTest"/>
+        <method signature="FixedEnvironmentTest.testCleanStateIsolationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testCleanStateIsolationFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testCleanupVerificationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testCleanupVerificationFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testMultipleOperationsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testMultipleOperationsFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testRegisterUserWithUniqueDataFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testRegisterUserWithUniqueDataFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedEnvironmentTest.testSessionHandlingFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" name="testSessionHandlingFixed" class="com.flakiness.tests.fixed.FixedEnvironmentTest"/>
+        <method signature="FixedNetworkLatencyTest.testMultipleFieldsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testMultipleFieldsFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FixedNetworkLatencyTest.testNetworkStatusFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testNetworkStatusFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FixedNetworkLatencyTest.testUserDataLoadFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testUserDataLoadFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FixedWaitConditionsTest.testAttributeBasedWaitFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testAttributeBasedWaitFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testCombinedWaitStrategyFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testCombinedWaitStrategyFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testCoveredElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testCoveredElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testHiddenElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testHiddenElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+        <method signature="FixedWaitConditionsTest.testStaleElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" name="testStaleElementFixed" class="com.flakiness.tests.fixed.FixedWaitConditionsTest"/>
+      </group> <!-- fixed -->
+      <group name="network">
+        <method signature="FixedNetworkLatencyTest.testMultipleFieldsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testMultipleFieldsFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FixedNetworkLatencyTest.testNetworkStatusFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testNetworkStatusFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FixedNetworkLatencyTest.testUserDataLoadFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" name="testUserDataLoadFixed" class="com.flakiness.tests.fixed.FixedNetworkLatencyTest"/>
+        <method signature="FlakyNetworkLatencyTest.testMultipleFieldsFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" name="testMultipleFieldsFlaky" class="com.flakiness.tests.flaky.FlakyNetworkLatencyTest"/>
+        <method signature="FlakyNetworkLatencyTest.testUserDataLoadFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" name="testUserDataLoadFlaky" class="com.flakiness.tests.flaky.FlakyNetworkLatencyTest"/>
+      </group> <!-- network -->
+      <group name="animation">
+        <method signature="FixedAnimationTest.testAnimatedButtonClickFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testAnimatedButtonClickFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testDebouncedInputFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testDebouncedInputFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testMultipleInputsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testMultipleInputsFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FixedAnimationTest.testSingleClickWithDebounceFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" name="testSingleClickWithDebounceFixed" class="com.flakiness.tests.fixed.FixedAnimationTest"/>
+        <method signature="FlakyAnimationTest.testAnimatedButtonClickFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testAnimatedButtonClickFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+        <method signature="FlakyAnimationTest.testDebouncedInputFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testDebouncedInputFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+        <method signature="FlakyAnimationTest.testRapidClicksFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" name="testRapidClicksFlaky" class="com.flakiness.tests.flaky.FlakyAnimationTest"/>
+      </group> <!-- animation -->
+    </groups>
+    <test started-at="2026-01-12T18:49:13 IST" name="All Tests" finished-at="2026-01-12T18:52:04 IST" duration-ms="171012">
+      <class name="com.flakiness.tests.flaky.FlakyAsyncRenderingTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:20 IST" name="setUp" finished-at="2026-01-12T18:51:21 IST" duration-ms="999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleRerendersFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:21 IST" name="testMultipleRerendersFlaky" description="STABILIZED: Handles multiple re-renders properly" finished-at="2026-01-12T18:51:25 IST" duration-ms="3538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleRerendersFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:25 IST" name="tearDown" finished-at="2026-01-12T18:51:25 IST" duration-ms="277" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleRerendersFlaky status=SUCCESS method=FlakyAsyncRenderingTest.testMultipleRerendersFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:25 IST" name="setUp" finished-at="2026-01-12T18:51:26 IST" duration-ms="978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRenderCountFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:26 IST" name="testRenderCountFlaky" description="STABILIZED: Waits for render to complete" finished-at="2026-01-12T18:51:28 IST" duration-ms="2435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRenderCountFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:28 IST" name="tearDown" finished-at="2026-01-12T18:51:29 IST" duration-ms="289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRenderCountFlaky status=SUCCESS method=FlakyAsyncRenderingTest.testRenderCountFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:29 IST" name="setUp" finished-at="2026-01-12T18:51:30 IST" duration-ms="1006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRerenderWithoutStalenessHandling()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:30 IST" name="testRerenderWithoutStalenessHandling" description="STABILIZED: Handles element staleness properly" finished-at="2026-01-12T18:51:32 IST" duration-ms="2400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRerenderWithoutStalenessHandling -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81]" started-at="2026-01-12T18:51:32 IST" name="tearDown" finished-at="2026-01-12T18:51:32 IST" duration-ms="318" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRerenderWithoutStalenessHandling status=SUCCESS method=FlakyAsyncRenderingTest.testRerenderWithoutStalenessHandling()[pri:0, instance:com.flakiness.tests.flaky.FlakyAsyncRenderingTest@7dfd3c81] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.flaky.FlakyAsyncRenderingTest -->
+      <class name="com.flakiness.tests.fixed.FixedWaitConditionsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:32 IST" name="setUp" finished-at="2026-01-12T18:50:33 IST" duration-ms="950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAttributeBasedWaitFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:33 IST" name="testAttributeBasedWaitFixed" description="FIXED: Uses attribute-based wait instead of hardcoded timeout" finished-at="2026-01-12T18:50:35 IST" duration-ms="1967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAttributeBasedWaitFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:35 IST" name="tearDown" finished-at="2026-01-12T18:50:35 IST" duration-ms="246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAttributeBasedWaitFixed status=SUCCESS method=FixedWaitConditionsTest.testAttributeBasedWaitFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:35 IST" name="setUp" finished-at="2026-01-12T18:50:36 IST" duration-ms="1051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCombinedWaitStrategyFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:36 IST" name="testCombinedWaitStrategyFixed" description="FIXED: Combined wait strategy" finished-at="2026-01-12T18:50:39 IST" duration-ms="3145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCombinedWaitStrategyFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:39 IST" name="tearDown" finished-at="2026-01-12T18:50:40 IST" duration-ms="1114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCombinedWaitStrategyFixed status=SUCCESS method=FixedWaitConditionsTest.testCombinedWaitStrategyFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:40 IST" name="setUp" finished-at="2026-01-12T18:50:41 IST" duration-ms="940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCoveredElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:41 IST" name="testCoveredElementFixed" description="FIXED: Waits for clickability, not just visibility" finished-at="2026-01-12T18:50:45 IST" duration-ms="3584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCoveredElementFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:45 IST" name="tearDown" finished-at="2026-01-12T18:50:45 IST" duration-ms="269" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCoveredElementFixed status=SUCCESS method=FixedWaitConditionsTest.testCoveredElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:45 IST" name="setUp" finished-at="2026-01-12T18:50:46 IST" duration-ms="977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHiddenElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:46 IST" name="testHiddenElementFixed" description="FIXED: Waits for visibility, not just presence" finished-at="2026-01-12T18:50:49 IST" duration-ms="2931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHiddenElementFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:49 IST" name="tearDown" finished-at="2026-01-12T18:50:49 IST" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHiddenElementFixed status=SUCCESS method=FixedWaitConditionsTest.testHiddenElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:49 IST" name="setUp" finished-at="2026-01-12T18:50:50 IST" duration-ms="1094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testStaleElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:50 IST" name="testStaleElementFixed" description="FIXED: Properly handles stale elements" finished-at="2026-01-12T18:50:53 IST" duration-ms="2329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStaleElementFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487]" started-at="2026-01-12T18:50:53 IST" name="tearDown" finished-at="2026-01-12T18:50:53 IST" duration-ms="304" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testStaleElementFixed status=SUCCESS method=FixedWaitConditionsTest.testStaleElementFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedWaitConditionsTest@4dc27487] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.fixed.FixedWaitConditionsTest -->
+      <class name="com.flakiness.tests.flaky.FlakyAnimationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:50:53 IST" name="setUp" finished-at="2026-01-12T18:50:54 IST" duration-ms="949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAnimatedButtonClickFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:50:54 IST" name="testAnimatedButtonClickFlaky" description="STABILIZED: Waits for animation and debounce completion" finished-at="2026-01-12T18:51:04 IST" duration-ms="10515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAnimatedButtonClickFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:04 IST" name="tearDown" finished-at="2026-01-12T18:51:05 IST" duration-ms="301" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAnimatedButtonClickFlaky status=SUCCESS method=FlakyAnimationTest.testAnimatedButtonClickFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:05 IST" name="setUp" finished-at="2026-01-12T18:51:06 IST" duration-ms="958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDebouncedInputFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:06 IST" name="testDebouncedInputFlaky" description="STABILIZED: Waits for debounced input processing" finished-at="2026-01-12T18:51:09 IST" duration-ms="3187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDebouncedInputFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:09 IST" name="tearDown" finished-at="2026-01-12T18:51:09 IST" duration-ms="244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDebouncedInputFlaky status=SUCCESS method=FlakyAnimationTest.testDebouncedInputFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:09 IST" name="setUp" finished-at="2026-01-12T18:51:10 IST" duration-ms="979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRapidClicksFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:10 IST" name="testRapidClicksFlaky" description="STABILIZED: Handles rapid clicks with debounce consideration" finished-at="2026-01-12T18:51:20 IST" duration-ms="9653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRapidClicksFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55]" started-at="2026-01-12T18:51:20 IST" name="tearDown" finished-at="2026-01-12T18:51:20 IST" duration-ms="284" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRapidClicksFlaky status=SUCCESS method=FlakyAnimationTest.testRapidClicksFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyAnimationTest@6a4f1a55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.flaky.FlakyAnimationTest -->
+      <class name="com.flakiness.tests.flaky.FlakyEnvironmentTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:32 IST" name="setUp" finished-at="2026-01-12T18:51:33 IST" duration-ms="969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRegisterUser1Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:33 IST" name="testRegisterUser1Flaky" description="STABILIZED: Clears data before registration to avoid conflicts" finished-at="2026-01-12T18:51:35 IST" duration-ms="1364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUser1Flaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:35 IST" name="tearDown" finished-at="2026-01-12T18:51:35 IST" duration-ms="242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegisterUser1Flaky status=SUCCESS method=FlakyEnvironmentTest.testRegisterUser1Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:35 IST" name="setUp" finished-at="2026-01-12T18:51:36 IST" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRegisterUser2Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:36 IST" name="testRegisterUser2Flaky" description="STABILIZED: Another registration with cleanup" finished-at="2026-01-12T18:51:37 IST" duration-ms="1353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUser2Flaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:37 IST" name="tearDown" finished-at="2026-01-12T18:51:37 IST" duration-ms="261" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegisterUser2Flaky status=SUCCESS method=FlakyEnvironmentTest.testRegisterUser2Flaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:37 IST" name="setUp" finished-at="2026-01-12T18:51:38 IST" duration-ms="958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSessionPollutionFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:38 IST" name="testSessionPollutionFlaky" description="STABILIZED: Resets session/cookies for isolation" finished-at="2026-01-12T18:51:41 IST" duration-ms="2127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSessionPollutionFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d]" started-at="2026-01-12T18:51:41 IST" name="tearDown" finished-at="2026-01-12T18:51:41 IST" duration-ms="299" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSessionPollutionFlaky status=SUCCESS method=FlakyEnvironmentTest.testSessionPollutionFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyEnvironmentTest@2584b82d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.flaky.FlakyEnvironmentTest -->
+      <class name="com.flakiness.tests.fixed.FixedEnvironmentTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:49:59 IST" name="setUp" finished-at="2026-01-12T18:50:00 IST" duration-ms="1041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:00 IST" name="setUpEnvironment" finished-at="2026-01-12T18:50:02 IST" duration-ms="2307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpEnvironment -->
+        <test-method signature="testCleanStateIsolationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:02 IST" name="testCleanStateIsolationFixed" description="FIXED: Verifies clean state isolation" finished-at="2026-01-12T18:50:02 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCleanStateIsolationFixed -->
+        <test-method is-config="true" signature="cleanUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:02 IST" name="cleanUpEnvironment" finished-at="2026-01-12T18:50:02 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpEnvironment -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:02 IST" name="tearDown" finished-at="2026-01-12T18:50:03 IST" duration-ms="339" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCleanStateIsolationFixed status=SUCCESS method=FixedEnvironmentTest.testCleanStateIsolationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:03 IST" name="setUp" finished-at="2026-01-12T18:50:04 IST" duration-ms="1074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:04 IST" name="setUpEnvironment" finished-at="2026-01-12T18:50:06 IST" duration-ms="2221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpEnvironment -->
+        <test-method signature="testCleanupVerificationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:06 IST" name="testCleanupVerificationFixed" description="FIXED: LocalStorage cleanup verification" finished-at="2026-01-12T18:50:06 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCleanupVerificationFixed -->
+        <test-method is-config="true" signature="cleanUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:06 IST" name="cleanUpEnvironment" finished-at="2026-01-12T18:50:06 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpEnvironment -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:06 IST" name="tearDown" finished-at="2026-01-12T18:50:06 IST" duration-ms="406" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCleanupVerificationFixed status=SUCCESS method=FixedEnvironmentTest.testCleanupVerificationFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:06 IST" name="setUp" finished-at="2026-01-12T18:50:07 IST" duration-ms="1057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:08 IST" name="setUpEnvironment" finished-at="2026-01-12T18:50:10 IST" duration-ms="2300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpEnvironment -->
+        <test-method signature="testMultipleOperationsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:10 IST" name="testMultipleOperationsFixed" description="FIXED: Multiple operations with state tracking" finished-at="2026-01-12T18:50:10 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleOperationsFixed -->
+        <test-method is-config="true" signature="cleanUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:10 IST" name="cleanUpEnvironment" finished-at="2026-01-12T18:50:10 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpEnvironment -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:10 IST" name="tearDown" finished-at="2026-01-12T18:50:11 IST" duration-ms="411" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleOperationsFixed status=SUCCESS method=FixedEnvironmentTest.testMultipleOperationsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:11 IST" name="setUp" finished-at="2026-01-12T18:50:12 IST" duration-ms="1060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:12 IST" name="setUpEnvironment" finished-at="2026-01-12T18:50:14 IST" duration-ms="2452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpEnvironment -->
+        <test-method signature="testRegisterUserWithUniqueDataFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:14 IST" name="testRegisterUserWithUniqueDataFixed" description="FIXED: Uses unique test data" finished-at="2026-01-12T18:50:14 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUserWithUniqueDataFixed -->
+        <test-method is-config="true" signature="cleanUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:14 IST" name="cleanUpEnvironment" finished-at="2026-01-12T18:50:14 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpEnvironment -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:14 IST" name="tearDown" finished-at="2026-01-12T18:50:15 IST" duration-ms="374" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegisterUserWithUniqueDataFixed status=SUCCESS method=FixedEnvironmentTest.testRegisterUserWithUniqueDataFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:15 IST" name="setUp" finished-at="2026-01-12T18:50:16 IST" duration-ms="1004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:16 IST" name="setUpEnvironment" finished-at="2026-01-12T18:50:18 IST" duration-ms="2350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpEnvironment -->
+        <test-method signature="testSessionHandlingFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:18 IST" name="testSessionHandlingFixed" description="FIXED: Handles session correctly" finished-at="2026-01-12T18:50:18 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSessionHandlingFixed -->
+        <test-method is-config="true" signature="cleanUpEnvironment()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:18 IST" name="cleanUpEnvironment" finished-at="2026-01-12T18:50:18 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpEnvironment -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd]" started-at="2026-01-12T18:50:18 IST" name="tearDown" finished-at="2026-01-12T18:50:19 IST" duration-ms="395" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSessionHandlingFixed status=SUCCESS method=FixedEnvironmentTest.testSessionHandlingFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedEnvironmentTest@2657d4dd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.fixed.FixedEnvironmentTest -->
+      <class name="com.flakiness.tests.fixed.FixedAnimationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:13 IST" name="setUp" finished-at="2026-01-12T18:49:16 IST" duration-ms="2706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAnimatedButtonClickFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:16 IST" name="testAnimatedButtonClickFixed" description="FIXED: Waits for animation and debounce completion" finished-at="2026-01-12T18:49:26 IST" duration-ms="9452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAnimatedButtonClickFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:26 IST" name="tearDown" finished-at="2026-01-12T18:49:26 IST" duration-ms="281" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAnimatedButtonClickFixed status=SUCCESS method=FixedAnimationTest.testAnimatedButtonClickFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:26 IST" name="setUp" finished-at="2026-01-12T18:49:27 IST" duration-ms="1149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDebouncedInputFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:27 IST" name="testDebouncedInputFixed" description="FIXED: Waits for debounced input processing" finished-at="2026-01-12T18:49:31 IST" duration-ms="3865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDebouncedInputFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:31 IST" name="tearDown" finished-at="2026-01-12T18:49:31 IST" duration-ms="314" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDebouncedInputFixed status=SUCCESS method=FixedAnimationTest.testDebouncedInputFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:31 IST" name="setUp" finished-at="2026-01-12T18:49:32 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleInputsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:32 IST" name="testMultipleInputsFixed" description="FIXED: Multiple inputs with debounce handling" finished-at="2026-01-12T18:49:37 IST" duration-ms="5087" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleInputsFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:37 IST" name="tearDown" finished-at="2026-01-12T18:49:38 IST" duration-ms="295" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleInputsFixed status=SUCCESS method=FixedAnimationTest.testMultipleInputsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:38 IST" name="setUp" finished-at="2026-01-12T18:49:39 IST" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSingleClickWithDebounceFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:39 IST" name="testSingleClickWithDebounceFixed" description="FIXED: Single click with proper wait for count change" finished-at="2026-01-12T18:49:42 IST" duration-ms="3656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSingleClickWithDebounceFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b]" started-at="2026-01-12T18:49:42 IST" name="tearDown" finished-at="2026-01-12T18:49:43 IST" duration-ms="290" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSingleClickWithDebounceFixed status=SUCCESS method=FixedAnimationTest.testSingleClickWithDebounceFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAnimationTest@29d80d2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.fixed.FixedAnimationTest -->
+      <class name="com.flakiness.tests.flaky.FlakyNetworkLatencyTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:41 IST" name="setUp" finished-at="2026-01-12T18:51:42 IST" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleFieldsFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:42 IST" name="testMultipleFieldsFlaky" description="STABILIZED: Accounts for data load time properly" finished-at="2026-01-12T18:51:45 IST" duration-ms="3526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleFieldsFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:45 IST" name="tearDown" finished-at="2026-01-12T18:51:46 IST" duration-ms="285" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleFieldsFlaky status=SUCCESS method=FlakyNetworkLatencyTest.testMultipleFieldsFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:46 IST" name="setUp" finished-at="2026-01-12T18:51:47 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserDataLoadFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:47 IST" name="testUserDataLoadFlaky" description="STABILIZED: Waits for network completion instead of just DOM" finished-at="2026-01-12T18:51:49 IST" duration-ms="2889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDataLoadFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656]" started-at="2026-01-12T18:51:49 IST" name="tearDown" finished-at="2026-01-12T18:51:50 IST" duration-ms="307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testUserDataLoadFlaky status=SUCCESS method=FlakyNetworkLatencyTest.testUserDataLoadFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyNetworkLatencyTest@7bbc8656] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.flaky.FlakyNetworkLatencyTest -->
+      <class name="com.flakiness.tests.flaky.FlakyWaitConditionsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:50 IST" name="setUp" finished-at="2026-01-12T18:51:51 IST" duration-ms="1013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCoveredElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:51 IST" name="testCoveredElementFlaky" description="STABILIZED: Waits for element to be clickable (not covered)" finished-at="2026-01-12T18:51:52 IST" duration-ms="1392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCoveredElementFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:52 IST" name="tearDown" finished-at="2026-01-12T18:51:52 IST" duration-ms="271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCoveredElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testCoveredElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:52 IST" name="setUp" finished-at="2026-01-12T18:51:53 IST" duration-ms="961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHardcodedTimeoutFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:53 IST" name="testHardcodedTimeoutFlaky" description="STABILIZED: Uses proper waits instead of hardcoded timeouts" finished-at="2026-01-12T18:51:56 IST" duration-ms="2852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHardcodedTimeoutFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:56 IST" name="tearDown" finished-at="2026-01-12T18:51:57 IST" duration-ms="272" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHardcodedTimeoutFlaky status=SUCCESS method=FlakyWaitConditionsTest.testHardcodedTimeoutFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:57 IST" name="setUp" finished-at="2026-01-12T18:51:57 IST" duration-ms="939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHiddenElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:51:57 IST" name="testHiddenElementFlaky" description="STABILIZED: Waits for visibility instead of just presence" finished-at="2026-01-12T18:52:00 IST" duration-ms="2975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHiddenElementFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:52:00 IST" name="tearDown" finished-at="2026-01-12T18:52:01 IST" duration-ms="279" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHiddenElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testHiddenElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:52:01 IST" name="setUp" finished-at="2026-01-12T18:52:02 IST" duration-ms="963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testStaleElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:52:02 IST" name="testStaleElementFlaky" description="STABILIZED: Handles stale element properly" finished-at="2026-01-12T18:52:04 IST" duration-ms="2269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStaleElementFlaky -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6]" started-at="2026-01-12T18:52:04 IST" name="tearDown" finished-at="2026-01-12T18:52:04 IST" duration-ms="306" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testStaleElementFlaky status=SUCCESS method=FlakyWaitConditionsTest.testStaleElementFlaky()[pri:0, instance:com.flakiness.tests.flaky.FlakyWaitConditionsTest@6933b6c6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.flaky.FlakyWaitConditionsTest -->
+      <class name="com.flakiness.tests.fixed.FixedAsyncRenderingTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:43 IST" name="setUp" finished-at="2026-01-12T18:49:44 IST" duration-ms="1044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleRerendersFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:44 IST" name="testMultipleRerendersFixed" description="FIXED: Multiple re-renders with proper waits" finished-at="2026-01-12T18:49:47 IST" duration-ms="3659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleRerendersFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:47 IST" name="tearDown" finished-at="2026-01-12T18:49:48 IST" duration-ms="264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleRerendersFixed status=SUCCESS method=FixedAsyncRenderingTest.testMultipleRerendersFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:48 IST" name="setUp" finished-at="2026-01-12T18:49:49 IST" duration-ms="997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRenderCountFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:49 IST" name="testRenderCountFixed" description="FIXED: Waits for specific render count" finished-at="2026-01-12T18:49:51 IST" duration-ms="2444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRenderCountFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:51 IST" name="tearDown" finished-at="2026-01-12T18:49:51 IST" duration-ms="322" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRenderCountFixed status=SUCCESS method=FixedAsyncRenderingTest.testRenderCountFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:51 IST" name="setUp" finished-at="2026-01-12T18:49:52 IST" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRenderIdChangeFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:52 IST" name="testRenderIdChangeFixed" description="FIXED: Waits for render ID change" finished-at="2026-01-12T18:49:55 IST" duration-ms="2398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRenderIdChangeFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:55 IST" name="tearDown" finished-at="2026-01-12T18:49:55 IST" duration-ms="343" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRenderIdChangeFixed status=SUCCESS method=FixedAsyncRenderingTest.testRenderIdChangeFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:55 IST" name="setUp" finished-at="2026-01-12T18:49:56 IST" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRerenderWithStalenessHandling()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:56 IST" name="testRerenderWithStalenessHandling" description="FIXED: Properly handles staleness with re-fetching" finished-at="2026-01-12T18:49:58 IST" duration-ms="2393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRerenderWithStalenessHandling -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942]" started-at="2026-01-12T18:49:58 IST" name="tearDown" finished-at="2026-01-12T18:49:59 IST" duration-ms="310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRerenderWithStalenessHandling status=SUCCESS method=FixedAsyncRenderingTest.testRerenderWithStalenessHandling()[pri:0, instance:com.flakiness.tests.fixed.FixedAsyncRenderingTest@4f0f2942] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.fixed.FixedAsyncRenderingTest -->
+      <class name="com.flakiness.tests.fixed.FixedNetworkLatencyTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:19 IST" name="setUp" finished-at="2026-01-12T18:50:20 IST" duration-ms="1051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleFieldsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:20 IST" name="testMultipleFieldsFixed" description="FIXED: Validates actual content not &#039;Loading...&#039;" finished-at="2026-01-12T18:50:23 IST" duration-ms="3043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleFieldsFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:23 IST" name="tearDown" finished-at="2026-01-12T18:50:23 IST" duration-ms="257" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleFieldsFixed status=SUCCESS method=FixedNetworkLatencyTest.testMultipleFieldsFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:23 IST" name="setUp" finished-at="2026-01-12T18:50:24 IST" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNetworkStatusFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:24 IST" name="testNetworkStatusFixed" description="FIXED: Validates network status indicators" finished-at="2026-01-12T18:50:27 IST" duration-ms="3075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNetworkStatusFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:27 IST" name="tearDown" finished-at="2026-01-12T18:50:28 IST" duration-ms="301" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNetworkStatusFixed status=SUCCESS method=FixedNetworkLatencyTest.testNetworkStatusFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:28 IST" name="setUp" finished-at="2026-01-12T18:50:29 IST" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserDataLoadFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:29 IST" name="testUserDataLoadFixed" description="FIXED: Waits for data-loaded attribute" finished-at="2026-01-12T18:50:32 IST" duration-ms="2981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDataLoadFixed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9]" started-at="2026-01-12T18:50:32 IST" name="tearDown" finished-at="2026-01-12T18:50:32 IST" duration-ms="266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testUserDataLoadFixed status=SUCCESS method=FixedNetworkLatencyTest.testUserDataLoadFixed()[pri:0, instance:com.flakiness.tests.fixed.FixedNetworkLatencyTest@7fb4f2a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.flakiness.tests.fixed.FixedNetworkLatencyTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- Selenium Flakiness Demo Suite -->
+</testng-results>

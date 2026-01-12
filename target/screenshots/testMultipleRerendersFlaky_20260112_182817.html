@@ -1,0 +1,281 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium Flakiness Demo - Why Tests Fail</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style type="text/css">.event-log { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }</style></head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔬 Selenium Test Flakiness Demo</h1>
+            <p class="subtitle">Understanding why Selenium tests become flaky over time</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn" data-tab="network">Network Latency</button>
+            <button class="tab-btn active" data-tab="async">Async Rendering</button>
+            <button class="tab-btn" data-tab="animation">Animations</button>
+            <button class="tab-btn" data-tab="waits">Wait Conditions</button>
+            <button class="tab-btn" data-tab="environment">Environment</button>
+        </nav>
+
+        <!-- Network Latency Scenario -->
+        <div id="network" class="tab-content">
+            <div class="scenario-header">
+                <h2>🌐 Network Latency vs DOM Readiness</h2>
+                <p>Element appears in DOM immediately, but data loads asynchronously</p>
+            </div>
+
+            <div class="controls">
+                <label>
+                    API Delay: <span id="apiDelayValue">2000</span>ms
+                    <input type="range" id="apiDelay" min="0" max="5000" value="2000" step="100">
+                </label>
+                <button class="btn-primary" id="loadData">Load User Data</button>
+            </div>
+
+            <div class="result-box">
+                <div class="status-indicator">
+                    <span class="indicator dom-ready" id="domStatus">⏳ DOM Not Ready</span>
+                    <span class="indicator network-ready" id="networkStatus">⏳ Network Pending</span>
+                </div>
+                
+                <div id="userCard" class="user-card hidden">
+                    <h3 id="userName" data-loaded="false">Loading...</h3>
+                    <p id="userEmail" data-loaded="false">Loading email...</p>
+                    <p id="userRole" data-loaded="false">Loading role...</p>
+                    <div class="timestamp">Last updated: <span id="timestamp">Never</span></div>
+                </div>
+            </div>
+
+            <div class="explanation">
+                <h4>Why This Causes Flakiness:</h4>
+                <ul>
+                    <li><strong>DOM Ready ≠ Data Ready:</strong> Element is visible but contains "Loading..." text</li>
+                    <li><strong>Race Condition:</strong> Test might pass if network is fast, fail if slow</li>
+                    <li><strong>Wrong Wait:</strong> <code>presenceOfElementLocated</code> returns too early</li>
+                </ul>
+                <h4>Proper Solution:</h4>
+                <ul>
+                    <li>Wait for <code>data-loaded="true"</code> attribute</li>
+                    <li>Use custom ExpectedConditions for API completion</li>
+                    <li>Validate actual content, not just element presence</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Async Rendering Scenario -->
+        <div id="async" class="tab-content active">
+            <div class="scenario-header">
+                <h2>⚡ JS Event Loop &amp; Async Rendering</h2>
+                <p>React-like component re-rendering causing element staleness</p>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Render Delay: <span id="renderDelayValue">1000</span>ms
+                    <input type="range" id="renderDelay" min="100" max="3000" value="1000" step="100">
+                </label>
+                <button class="btn-primary" id="triggerRerender">Trigger Re-render</button>
+            </div>
+
+            <div class="result-box">
+                <div class="status-indicator">
+                    <span class="indicator render-count">Render Count: <span id="renderCount">0</span></span>
+                </div>
+                
+                <div id="dynamicContent" data-render-id="0">
+                    <div class="item" data-item-id="1">Item 1 - Render #<span class="render-num">0</span></div>
+                    <div class="item" data-item-id="2">Item 2 - Render #<span class="render-num">0</span></div>
+                    <div class="item" data-item-id="3">Item 3 - Render #<span class="render-num">0</span></div>
+                </div>
+            </div>
+
+            <div class="explanation">
+                <h4>Why This Causes Flakiness:</h4>
+                <ul>
+                    <li><strong>StaleElementReferenceException:</strong> Element reference becomes invalid after re-render</li>
+                    <li><strong>Event Loop Delays:</strong> setTimeout/Promise chains can cause unexpected timing</li>
+                    <li><strong>DOM Replacement:</strong> New elements created, old references dead</li>
+                </ul>
+                <h4>Proper Solution:</h4>
+                <ul>
+                    <li>Use <code>stalenessOf</code> to wait for element replacement</li>
+                    <li>Re-fetch elements after detecting staleness</li>
+                    <li>Wait for stable <code>data-render-id</code> attribute</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Animation Scenario -->
+        <div id="animation" class="tab-content">
+            <div class="scenario-header">
+                <h2>🎭 Animation &amp; Debounce Delays</h2>
+                <p>Elements clickable but interactions ignored during animations</p>
+            </div>
+
+            <div class="controls">
+                <label>
+                    Animation Duration: <span id="animDurationValue">2000</span>ms
+                    <input type="range" id="animDuration" min="500" max="5000" value="2000" step="100">
+                </label>
+                <label>
+                    Debounce Delay: <span id="debounceDelayValue">1500</span>ms
+                    <input type="range" id="debounceDelay" min="0" max="3000" value="1500" step="100">
+                </label>
+            </div>
+
+            <div class="result-box">
+                <button class="animated-btn" id="animatedButton">
+                    <span class="btn-text">Click Me (Animated)</span>
+                    <span class="btn-loader hidden">Processing...</span>
+                </button>
+
+                <div class="counter-display">
+                    Click Count: <span id="clickCount">0</span>
+                    <small>(Debounced)</small>
+                </div>
+
+                <input type="text" id="debouncedInput" placeholder="Type here (debounced)..." class="debounced-input">
+                <div class="input-echo">
+                    Processed Value: <span id="processedValue">none</span>
+                </div>
+            </div>
+
+            <div class="explanation">
+                <h4>Why This Causes Flakiness:</h4>
+                <ul>
+                    <li><strong>Click Intercepted:</strong> Element moving during animation blocks clicks</li>
+                    <li><strong>Debounce Ignored:</strong> Click happens but action debounced away</li>
+                    <li><strong>CSS Transitions:</strong> Element "clickable" but visually unavailable</li>
+                </ul>
+                <h4>Proper Solution:</h4>
+                <ul>
+                    <li>Wait for CSS <code>animation-play-state: paused</code> or completion</li>
+                    <li>Account for debounce delays in assertions</li>
+                    <li>Use custom wait: element stable position + clickable</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Wait Conditions Scenario -->
+        <div id="waits" class="tab-content">
+            <div class="scenario-header">
+                <h2>⏰ Improper Explicit Wait Conditions</h2>
+                <p>Using wrong ExpectedConditions for element state</p>
+            </div>
+
+            <div class="controls">
+                <button class="btn-primary" id="showHiddenElement">Show Hidden Element</button>
+                <button class="btn-primary" id="showOverlayElement">Show With Overlay</button>
+                <button class="btn-primary" id="resetWaitScenario">Reset</button>
+            </div>
+
+            <div class="result-box">
+                <!-- Present but not visible -->
+                <div id="hiddenElement" class="wait-element" style="display: none;">
+                    <p>I'm present in DOM but not visible!</p>
+                    <button id="hiddenButton">Can't Click Me Yet</button>
+                </div>
+
+                <!-- Visible but not clickable -->
+                <div id="overlayContainer" style="position: relative;">
+                    <button id="coveredButton" class="wait-element">I'm visible but covered!</button>
+                    <div id="overlay" class="overlay hidden"></div>
+                </div>
+
+                <!-- Will become stale -->
+                <div id="staleContainer">
+                    <div class="stale-element" data-version="1">
+                        Original Element (v1)
+                    </div>
+                </div>
+                <button class="btn-secondary" id="causeStaleElement">Replace Element</button>
+            </div>
+
+            <div class="explanation">
+                <h4>Why This Causes Flakiness:</h4>
+                <ul>
+                    <li><strong>presence ≠ visibility:</strong> Element exists but <code>display:none</code></li>
+                    <li><strong>visibility ≠ clickability:</strong> Element visible but overlaid</li>
+                    <li><strong>Staleness not handled:</strong> Old reference throws exception</li>
+                </ul>
+                <h4>Proper Solution:</h4>
+                <ul>
+                    <li>Use <code>visibilityOfElementLocated</code> for display checks</li>
+                    <li>Use <code>elementToBeClickable</code> for interactions</li>
+                    <li>Chain conditions: <code>stalenessOf</code> then re-locate</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Environment Coupling Scenario -->
+        <div id="environment" class="tab-content">
+            <div class="scenario-header">
+                <h2>🔗 Test Data &amp; Environment Coupling</h2>
+                <p>Shared state and test data causing unexpected failures</p>
+            </div>
+
+            <div class="controls">
+                <button class="btn-primary" id="registerUser">Register User</button>
+                <button class="btn-secondary" id="clearUsers">Clear All Users</button>
+                <button class="btn-secondary" id="resetEnvironment">Reset Environment</button>
+            </div>
+
+            <div class="result-box">
+                <div class="user-list">
+                    <h4>Registered Users (Shared State):</h4>
+                    <ul id="userList">
+                        <li class="empty-state">No users registered</li>
+                    </ul>
+                </div>
+
+                <div class="environment-state">
+                    <h4>Environment State:</h4>
+                    <div class="state-item">
+                        Session ID: <code id="sessionId">none</code>
+                    </div>
+                    <div class="state-item">
+                        Last Action: <code id="lastAction">none</code>
+                    </div>
+                    <div class="state-item">
+                        Cookie Set: <code id="cookieStatus">false</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explanation">
+                <h4>Why This Causes Flakiness:</h4>
+                <ul>
+                    <li><strong>Shared Data:</strong> Tests conflict when using same usernames/emails</li>
+                    <li><strong>State Pollution:</strong> Previous test's cookies/session affect next test</li>
+                    <li><strong>Execution Order:</strong> Test A passes alone, fails after Test B</li>
+                </ul>
+                <h4>Proper Solution:</h4>
+                <ul>
+                    <li>Generate unique test data per execution (timestamps, UUIDs)</li>
+                    <li>Clear cookies/localStorage in @BeforeMethod</li>
+                    <li>Use test isolation: separate sessions, incognito mode</li>
+                    <li>Implement proper teardown with data cleanup</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Event Log -->
+        <aside class="event-log">
+            <h3>📋 Event Log</h3>
+            <button class="btn-small" id="clearLog">Clear</button>
+            <div id="logContent" class="log-content"><div class="log-entry info">[6:28:17 PM] ⏱️ Macrotask 1: Preparing changes</div><div class="log-entry info">[6:28:17 PM] 📋 Microtask 1: Updating virtual DOM</div><div class="log-entry info">[6:28:17 PM] ⚡ Re-render triggered</div><div class="log-entry info">[6:28:16 PM] ⏱️ Macrotask 1: Preparing changes</div><div class="log-entry info">[6:28:16 PM] 📋 Microtask 1: Updating virtual DOM</div><div class="log-entry info">[6:28:16 PM] ⚡ Re-render triggered</div><div class="log-entry info">[6:28:15 PM] 📑 Switched to Async Rendering tab</div><div class="log-entry info">[6:28:15 PM] 📖 Select a tab to explore flakiness scenarios</div><div class="log-entry success">[6:28:15 PM] 🚀 Demo application loaded</div></div>
+        </aside>
+    </div>
+
+    <script src="scenarios/network-latency.js"></script>
+    <script src="scenarios/async-rendering.js"></script>
+    <script src="scenarios/animations.js"></script>
+    <script src="scenarios/wait-conditions.js"></script>
+    <script src="scenarios/environment.js"></script>
+    <script src="app.js"></script>
+
+
+</body></html>
