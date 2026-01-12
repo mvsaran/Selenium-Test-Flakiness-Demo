@@ -503,7 +503,7 @@ String username = "testuser_" + UUID.randomUUID();
 ---
 
 ## 👨‍💻 Author
-
+Saran Kumar
 Created as a comprehensive demonstration of Selenium test flakiness patterns and solutions.
 
 ---
